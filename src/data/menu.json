@@ -62,17 +62,6 @@
    }
   },
   {
-   "id": "breakfast",
-   "order": 6,
-   "name": {
-    "ar": "الفطور",
-    "ku": "نانی بەیانی",
-    "en": "Breakfast"
-   },
-   "fx": "morning",
-   "glyph": "cup"
-  },
-  {
    "id": "pizza",
    "order": 7,
    "name": {
@@ -104,17 +93,6 @@
    },
    "fx": "ripple",
    "glyph": "cup"
-  },
-  {
-   "id": "eastern-cuisine",
-   "order": 10,
-   "name": {
-    "ar": "المطبخ الشرقي",
-    "ku": "خواردنی ڕۆژهەڵاتی",
-    "en": "Eastern Cuisine"
-   },
-   "fx": "ornament",
-   "glyph": "bean"
   },
   {
    "id": "western-cuisine",
@@ -839,114 +817,6 @@
    "allergens": []
   },
   {
-   "id": "eggs-potato",
-   "category": "breakfast",
-   "name": {
-    "ar": "بيض وبطاطا",
-    "ku": "هێلکە و پەتاتە",
-    "en": "Eggs & Potato"
-   },
-   "price": 3500,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "eggs-tomato",
-   "category": "breakfast",
-   "name": {
-    "ar": "بيض وطماطم",
-    "ku": "هێلکە و تەماتە",
-    "en": "Eggs & Tomato"
-   },
-   "price": 3500,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "sunny-side-up-eggs",
-   "category": "breakfast",
-   "name": {
-    "ar": "بيض عين",
-    "ku": "هێلکەی چاو",
-    "en": "Sunny-Side-Up Eggs"
-   },
-   "price": 3000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": [],
-   "review": "REVIEW: source English 'EGGS CHAW' is unclear; name follows the Arabic 'بيض عين' (sunny-side-up eggs)."
-  },
-  {
-   "id": "eggs-kas",
-   "category": "breakfast",
-   "name": {
-    "ar": "بيض وكص",
-    "ku": "هێلکە و کص",
-    "en": "Eggs & Kas"
-   },
-   "price": 6000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": [],
-   "review": "REVIEW: 'كص / KAS' is unclear in the source — transliterated as written, not guessed."
-  },
-  {
-   "id": "kofta-ba-gosht",
-   "category": "breakfast",
-   "name": {
-    "ar": "كبة سراي",
-    "ku": "کوبەی سەرا",
-    "en": "Kofta Ba Gosht"
-   },
-   "price": 5000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": [],
-   "review": "REVIEW: source English (Kofta Ba Gosht) and Arabic (كبة سراي) names differ — both kept as written."
-  },
-  {
-   "id": "makhlama-beef",
-   "category": "breakfast",
-   "name": {
-    "ar": "مخلمة باللحم",
-    "ku": "مەخلەمە بە گۆشت",
-    "en": "Makhlama with Beef"
-   },
-   "price": 5000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "baqla-egg",
-   "category": "breakfast",
-   "name": {
-    "ar": "باقلاء وبيض",
-    "ku": "باقڵە و هێلکە",
-    "en": "Broad Beans & Egg"
-   },
-   "price": 4000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
    "id": "margherita-pizza",
    "category": "pizza",
    "name": {
@@ -1210,96 +1080,6 @@
     "en": "Lentil Soup"
    },
    "price": 2000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "meat-quzi",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "قوزي لحم (350 غم)",
-    "ku": "قووزی گۆشت (350 گرام)",
-    "en": "Meat Quzi (350 g)"
-   },
-   "price": 19000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "chicken-quzi",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "قوزي دجاج",
-    "ku": "قووزی مریشک",
-    "en": "Chicken Quzi"
-   },
-   "price": 8000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "chicken-biryani",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "برياني دجاج",
-    "ku": "بریانی مریشک",
-    "en": "Chicken Biryani"
-   },
-   "price": 8000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "broad-bean-rice",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "رز باقلاء",
-    "ku": "برنجی باقڵە",
-    "en": "Broad Bean Rice"
-   },
-   "price": 3000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "plain-rice",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "رز سادة",
-    "ku": "برنجی سادە",
-    "en": "Plain Rice"
-   },
-   "price": 3000,
-   "description": null,
-   "image": null,
-   "featured": false,
-   "available": true,
-   "allergens": []
-  },
-  {
-   "id": "chicken-with-rice",
-   "category": "eastern-cuisine",
-   "name": {
-    "ar": "دجاج مع الرز",
-    "ku": "مریشک لەگەڵ برنج",
-    "en": "Chicken with Rice"
-   },
-   "price": 7000,
    "description": null,
    "image": null,
    "featured": false,

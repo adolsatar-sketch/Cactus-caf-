@@ -13,11 +13,9 @@
   "milkshakes": "MILK SHAKE",
   "fresh-juices": "JUICE",
   "mojitos": "MOJITO",
-  "breakfast": "BREAKFAST",
   "pizza": "PIZZA",
   "salads": "SALAD",
   "soups": "SOUP",
-  "eastern-cuisine": "EASTERN CUISINE",
   "western-cuisine": "WESTERN CUISINE",
   "pastries-cakes": "PASTRIES AND CAKES",
   "soft-drinks-water": "SOFT DRINKS & WATER",
@@ -29,11 +27,9 @@
   "milkshakes": 5,
   "fresh-juices": 11,
   "mojitos": 5,
-  "breakfast": 7,
   "pizza": 8,
   "salads": 7,
   "soups": 3,
-  "eastern-cuisine": 6,
   "western-cuisine": 23,
   "pastries-cakes": 9,
   "soft-drinks-water": 6,
@@ -455,69 +451,6 @@
    "price": 5000
   },
   {
-   "id": "eggs-potato",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "EGG AND PATATO",
-   "sourceAr": "بيض وبطاطا",
-   "sourcePrice": "3500",
-   "price": 3500
-  },
-  {
-   "id": "eggs-tomato",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "EGG AND TAMATO",
-   "sourceAr": "بيض وطماطم",
-   "sourcePrice": "3500",
-   "price": 3500
-  },
-  {
-   "id": "sunny-side-up-eggs",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "EGGS CHAW",
-   "sourceAr": "بيض عين",
-   "sourcePrice": "3000",
-   "price": 3000
-  },
-  {
-   "id": "eggs-kas",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "KAS AND EGG",
-   "sourceAr": "بيض وكص",
-   "sourcePrice": "6000",
-   "price": 6000
-  },
-  {
-   "id": "kofta-ba-gosht",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "KOFTA BA GOSHT",
-   "sourceAr": "كبه سراي",
-   "sourcePrice": "5000",
-   "price": 5000
-  },
-  {
-   "id": "makhlama-beef",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "MAXLAMA BEEF",
-   "sourceAr": "مخلمه باللحم",
-   "sourcePrice": "5000",
-   "price": 5000
-  },
-  {
-   "id": "baqla-egg",
-   "category": "breakfast",
-   "page": 2,
-   "sourceEn": "PAQLA AND EGG",
-   "sourceAr": "باقلاء وبيض",
-   "sourcePrice": "4000",
-   "price": 4000
-  },
-  {
    "id": "margherita-pizza",
    "category": "pizza",
    "page": 2,
@@ -678,60 +611,6 @@
    "sourceAr": "شوربه عدس",
    "sourcePrice": "2000",
    "price": 2000
-  },
-  {
-   "id": "meat-quzi",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "MEET QUZI (350 GR)",
-   "sourceAr": "قوزي لحم (350 غم)",
-   "sourcePrice": "19.000",
-   "price": 19000
-  },
-  {
-   "id": "chicken-quzi",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "CHICKEN QUZI",
-   "sourceAr": "قوزي دجاج",
-   "sourcePrice": "8000",
-   "price": 8000
-  },
-  {
-   "id": "chicken-biryani",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "BIRYANI CHICKEN",
-   "sourceAr": "برياني دجاج",
-   "sourcePrice": "8000",
-   "price": 8000
-  },
-  {
-   "id": "broad-bean-rice",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "BROAD BEAN RICE",
-   "sourceAr": "رز باقلاء",
-   "sourcePrice": "3000",
-   "price": 3000
-  },
-  {
-   "id": "plain-rice",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "SADA RICE",
-   "sourceAr": "رز سادة",
-   "sourcePrice": "3000",
-   "price": 3000
-  },
-  {
-   "id": "chicken-with-rice",
-   "category": "eastern-cuisine",
-   "page": 3,
-   "sourceEn": "CHICKEN WITH RICE",
-   "sourceAr": "دجاج مع الرز",
-   "sourcePrice": "7000",
-   "price": 7000
   },
   {
    "id": "mushroom-beef-steak",
